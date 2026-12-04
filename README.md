@@ -2,8 +2,8 @@
 
 An internal admin platform for a fictional e-commerce business. Manage products, watch stock, process customer orders, and see live analytics. Built with **HTML5, CSS3, vanilla JavaScript (ES6+)** and **LocalStorage**. No frameworks.
 
-- **Live demo:** _add your deployment link here_
-- **Repository:** _add your GitHub link here_
+- **Live demo:** https://stockflow-nine-gold.vercel.app/#/dashboard
+- **Repository:** https://github.com/TunazzinaEmma2002/StockFlow
 
 > On first launch the app is empty. Click **Load sample data** on the dashboard (or **Data tools** → *Load sample data*) to fill it with fictional products and orders. No real customer data is used.
 
